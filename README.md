@@ -44,9 +44,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyavani-Ramavath&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Divyavani-Ramavath&theme=tokyonight&hide_border=true" />
-</p>
+
 
 ---
 
